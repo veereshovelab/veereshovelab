@@ -1,7 +1,7 @@
 # Hey, I'm Veeresh Murkhandi
 
 
-## About Meeee
+## About Meee
 
 - Software Engineering / Computer Science student
 -  Building full-stack web applications
